@@ -9,6 +9,7 @@ How to assemble?
 2) Solder Cherry Mx 1U key switches to the PCB 
 3) Solder the 4 pin socket onto the PCB 
 4) Hold the boot button and plug in the RP2040 then drag the compiled binary file onto the board 
+      https://www.youtube.com/shorts/bDwgBBL8KW0?is=CQgSNBlLHPtqDU_G - toutorial
 5) Unplug From Power 
 6) Plug in the 1.3 IN OLED screen to the 4 pin header 
 7) Plug into power and start playing
@@ -19,3 +20,10 @@ Optional) Put a keyring on the 4MM hole in the top left
 
 Photo for refrence:
 <img width="1150" height="759" alt="forge hackclub com_projects_3299 - Google Chrome 12_28_2026 11_15_14 PM" src="https://github.com/user-attachments/assets/88271782-01bd-4430-88e9-6519461ec13c" />
+
+Schematic:
+<img width="1920" height="1064" alt="_Keys guide — Schematic Editor 12_28_2026 1_00_30 PM" src="https://github.com/user-attachments/assets/b945c97b-21f2-44b1-8169-abf0e9b2cbea" />
+
+PCB:
+<img width="1920" height="1064" alt="_Keys guide — PCB Editor 12_28_2026 6_01_24 PM" src="https://github.com/user-attachments/assets/643238b2-af1b-490d-b4bc-dc4bdff13874" />
+
