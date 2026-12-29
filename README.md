@@ -38,7 +38,7 @@ GrabCad Projects used:
 3) https://grabcad.com/library/redragon-zt02-keyboard-switch-1 (Keyswitch)
 
 Footprints that arent in KiCad 10 that I downloaded:
-1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/
+1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/ (XIAO RP2040)
 
 # BOM (Table format)
 | Name | Price (USD) | Link (Mainly Amazon) |
