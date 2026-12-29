@@ -4,7 +4,7 @@
 # What is Dinoroar? 
 My project is named Dinoroar. Dinoroar is a keychain that plays the dino game (the one that you get when you loose internet). It features Orph as the dino jumping over rocks and ducking under little boxes. I get bored really easially and at places I cant pull my phone out (school) im practially falling asleep. So I made this, it doesnt do anything world changing but it just brings a little joy into my life. 
 
-How to assemble? 
+# How to assemble? 
 1) Solder pin Headers to the XIAO Rp2040
 2) Solder Cherry Mx 1U key switches to the PCB 
 3) Solder the 4 pin socket onto the PCB 
