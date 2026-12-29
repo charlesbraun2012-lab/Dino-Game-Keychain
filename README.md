@@ -1,6 +1,9 @@
 # Dino-Game-Keychain
 <img width="1545" height="1999" alt="Dinoroar (1)" src="https://github.com/user-attachments/assets/4eea541a-4964-423a-b888-b6d76cd0c683" />
 
+# What is Dinoroar? 
+My project is named Dinoroar. Dinoroar is a keychain that plays the dino game (the one that you get when you loose internet). It features Orph as the dino jumping over rocks and ducking under little boxes. I get bored really easially and at places I cant pull my phone out (school) im practially falling asleep. So I made this, it doesnt do anything world changing but it just brings a little joy into my life. 
+
 How to assemble? 
 1) Solder pin Headers to the XIAO Rp2040
 2) Solder Cherry Mx 1U key switches to the PCB 
@@ -13,3 +16,6 @@ How to assemble?
 Optional) Print the back plate and attach with superglue/hot glue so the little nubs don't snag anything 
 
 Optional) Put a keyring on the 4MM hole in the top left 
+
+Photo for refrence:
+<img width="1150" height="759" alt="forge hackclub com_projects_3299 - Google Chrome 12_28_2026 11_15_14 PM" src="https://github.com/user-attachments/assets/88271782-01bd-4430-88e9-6519461ec13c" />
