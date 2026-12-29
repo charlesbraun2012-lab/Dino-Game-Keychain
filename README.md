@@ -39,7 +39,7 @@ GrabCad Projects used:
 
 Footprints that arent in KiCad 10 that I downloaded:
 
-1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/ (XIAO RP2040)
+   1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/ (XIAO RP2040)
 
 # BOM (Table format)
 | Name | Price (USD) | Link (Mainly Amazon) |
