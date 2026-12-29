@@ -14,7 +14,7 @@ How to assemble?
 6) Plug in the 1.3 IN OLED screen to the 4 pin header 
 7) Plug into power and start playing
    
-Optional) Print the back plate and attach with superglue/hot glue so the little nubs don't snag anything 
+Optional) Print the back plate and attach with superglue/hot glue so the little solder nubs don't snag anything 
 
 Optional) Put a keyring on the 4MM hole in the top left 
 
