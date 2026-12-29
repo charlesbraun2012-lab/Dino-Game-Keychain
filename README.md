@@ -1,4 +1,4 @@
-# Dino-Game-Keychain
+# Dinoroar
 <img width="1545" height="1999" alt="Dinoroar (1)" src="https://github.com/user-attachments/assets/4eea541a-4964-423a-b888-b6d76cd0c683" />
 
 # What is Dinoroar? 
@@ -27,3 +27,17 @@ Schematic:
 PCB:
 <img width="1920" height="1064" alt="_Keys guide — PCB Editor 12_28_2026 6_01_24 PM" src="https://github.com/user-attachments/assets/643238b2-af1b-490d-b4bc-dc4bdff13874" />
 
+# Known issues 
+Occasionally the code will start to tweak and make you reset. After reseating the connections its fine but I'm hoping with the PCB being all reliably connected it fixes the issue but if it does not work then I can review the code and figure out how to fix it. Its a really non issue but would be a pain if the PCB doesnt fix it. Anyways it should be an easy fix so im happy with it. 
+
+# Woah is that the stuff I used to make this no way thats crazy 
+
+GrabCad Projects used:
+1) https://grabcad.com/library/seeed-studio-xiao-rp2040-1 (XIAO RP2040)
+2) https://grabcad.com/library/1-3-oled-display-128x64-1 (1.3 OLED screen)
+3) https://grabcad.com/library/redragon-zt02-keyboard-switch-1 (Keyswitch)
+
+Footprints that arent in KiCad 10 that I downloaded:
+1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/
+
+Made with <3 by Cha Cha Cha Charles! Funded by Forge.hackclub.com 
