@@ -41,9 +41,13 @@ Footprints that arent in KiCad 10 that I downloaded:
 1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/
 
 # BOM (Table format)
-| Name | Price (USD) | Link (Amazon) |
+| Name | Price (USD) | Link (Mainly Amazon) |
 | --- | --- | --- |
-| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
-| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
+| XIAO Rp2040 | ~$10 | https://www.amazon.com/gp/product/B09NNVNW7M/ref=ox_sc_act_title_2?smid=A1YP59NGBNBZUR&th=1 |
+| Keyswitches | ~$8 (could only find a 50 pack) | amazon.com/gp/product/B0H3NZGMFG/ref=ox_sc_act_image_1?smid=AUW9GMH4BHU3H&psc=1 |
+| Pin Headers & Sockets | ~$9 | https://www.amazon.com/gp/product/B0B9MYBH6C/ref=ox_sc_act_title_3?smid=A2RVY1EQYPYVQD&th=1 |
+| Screen | ~$7 | https://www.amazon.com/gp/product/B0HFSCMGWD/ref=ox_sc_act_title_4?smid=A2Z10KY0342329&psc=1 |
+| PCB | ~$6 | https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010 |
+
 
 Made with <3 by Cha Cha Cha Charles! Funded by Forge.hackclub.com 
