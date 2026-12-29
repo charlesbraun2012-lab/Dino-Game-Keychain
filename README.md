@@ -11,4 +11,5 @@ How to assemble?
 7) Plug into power and start playing
    
 Optional) Print the back plate and attach with superglue/hot glue so the little nubs don't snag anything 
+
 Optional) Put a keyring on the 4MM hole in the top left 
