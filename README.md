@@ -8,6 +8,7 @@ How to assemble?
 4) Hold the boot button and plug in the RP2040 then drag the compiled binary file onto the board 
 5) Unplug From Power 
 6) Plug in the 1.3 IN OLED screen to the 4 pin header 
-7) Plug into power and start playing 
+7) Plug into power and start playing
+   
 Optional) Print the back plate and attach with superglue/hot glue so the little nubs don't snag anything 
 Optional) Put a keyring on the 4MM hole in the top left 
