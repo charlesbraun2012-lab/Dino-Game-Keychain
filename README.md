@@ -40,4 +40,10 @@ GrabCad Projects used:
 Footprints that arent in KiCad 10 that I downloaded:
 1)https://www.snapeda.com/parts/102010428/Seeed%20Studio/view-part/
 
+# BOM (Table format)
+| Header 1 | Header 2 | Header 3 |
+| --- | --- | --- |
+| Row 1, Col 1 | Row 1, Col 2 | Row 1, Col 3 |
+| Row 2, Col 1 | Row 2, Col 2 | Row 2, Col 3 |
+
 Made with <3 by Cha Cha Cha Charles! Funded by Forge.hackclub.com 
