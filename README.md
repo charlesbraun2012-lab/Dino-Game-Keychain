@@ -1,2 +1,2 @@
 # Dino-Game-Keychain
-Ouu im making a keychain that plays the dino game 
+https://hackclub.enterprise.slack.com/files/U0AQSGVUUS3/F0D0SBF4N0J/image.png
