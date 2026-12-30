@@ -50,6 +50,7 @@ Footprints that arent in KiCad 10 that I downloaded:
 | Screen | ~$7 | https://www.amazon.com/gp/product/B0HFSCMGWD/ref=ox_sc_act_title_4?smid=A2Z10KY0342329&psc=1 |
 | PCB | ~$6 | https://cart.jlcpcb.com/quote?stencilLayer=2&stencilWidth=100&stencilLength=100&stencilCounts=5&plateType=1&spm=Jlcpcb.Homepage.1010 |
 | Keycaps | ~$9 | https://www.amazon.com/Mechkeeb-Profile-Switches-Keyboard-Replacement/dp/B0BWDTBF1L?th=1 |
-| Total | ~50 | :/ |
+| Keyrings | ~$7 | https://www.amazon.com/Chain-Split-Keychain-Making-Jewelry/dp/B08SJP1H8L |
+| Total | ~57 | :/ |
 
 Made with <3 by Cha Cha Cha Charles! Funded by Forge.hackclub.com 
